@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Righteous&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div class="content container text-center mt-5 py-5">
+        <h1 class="d-inline">Bookmarker</h1>
+    </div>
+    <div class="item container pb-5">
+        <div class="addres text-center py-4">
+            <h2>Bookmark your favorite sites </h2>
+        </div>
+        <div class="mb-3">
+            <label for="bookMarkNameInput" class="form-label ps-3 fw-bold">Site Name</label>
+            <input oninput="isValidProductRegex(ValidRegex.bookNameRegex , this)" type="email" class="form-control" id="bookMarkNameInput" placeholder="Bookmark Name">
+           
+            <p class="text-danger fs-6 d-none s-3">Site name must contain at least 3 characters</p>
+           
+
+
+        </div>
+        <div class="mb-3 ">
+            <label for="websiteInput" class="form-label ps-3 fw-bold">Site URL</label>
+            <input oninput="isValidProductRegex(ValidRegex.websiteProductRegex , this)"  type="email" class="form-control" id="websiteInput" placeholder="Website URL">
+            <p class="text-danger fs-6 d-none s-3">Site URL must be a valid one</p>
+        </div>
+        <div class="text-center pt-3">
+            <button onclick="addProduct()" class="btn btn-danger px-5">submit</button>
+        </div>
+    </div>
+    
+
+
+
+
+
+        <div class="container elements bg-light mt-3">
+            <ul class="d-flex list-unstyled text-center fs-6 fw-bold">
+                <li class="w-25">index</li>
+                <li class="w-25">Website Name</li>
+                <li class="w-25">Visit</li>
+                <li class="w-25">Delete</li>
+            </ul>
+    </div>
+    <div id="containerStr" class="pb-5 mb-5"></div>
+
+
+
+    
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
